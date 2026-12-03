@@ -1,15 +1,28 @@
+# Android Studio settings
+.idea/
 *.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+
+# Local SDK configuration
 local.properties
+
+# Gradle, Kotlin and native build artefacts
+.gradle/
+.kotlin/
+build/
+.externalNativeBuild/
+.cxx/
+/captures/
+
+# Exported Android packages
+*.apk
+*.aab
+
+# Local signing keys and credentials
+*.jks
+*.keystore
+keystore.properties
+key.properties
+
+# macOS metadata
+.DS_Store
+._*
